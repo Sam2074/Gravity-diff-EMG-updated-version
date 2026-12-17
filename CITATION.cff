@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below and the L.O.O.P. dataset."
+title: "GravDiff-EMG: code for 'Gravity does not erase the individual'"
+authors:
+  - family-names: Sakib
+    given-names: MD Salman
+    affiliation: "The University of Texas Rio Grande Valley"
+license: MIT
+# repository-code: add the URL once the repository is public
+preferred-citation:
+  type: article
+  title: "Gravity does not erase the individual: person-specific leg-muscle activity across simulated lunar, Martian and Earth gravity"
+  authors:
+    - family-names: Sakib
+      given-names: MD Salman
+  journal: "Frontiers in Physiology"
+  status: submitted
+references:
+  - type: dataset
+    title: "Walking on the Moon: hypogravity drives the emergence of a proprioception-dependent locomotor state"
+    authors:
+      - family-names: Santuz
+        given-names: A.
+    version: "2"
+    doi: 10.5281/zenodo.20508188
+    year: 2026
