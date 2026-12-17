@@ -15,8 +15,7 @@ preferred-citation:
     - family-names: Sakib
       given-names: Md. Saiman
       orcid: "https://orcid.org/0009-0009-8410-706X"
-  journal: "The Journal of Physiology"
-  status: submitted
+  status: in-preparation
 references:
   - type: dataset
     title: "Walking on the Moon: hypogravity drives the emergence of a proprioception-dependent locomotor state"
