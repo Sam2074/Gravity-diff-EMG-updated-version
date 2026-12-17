@@ -3,7 +3,8 @@ message: "If you use this code, please cite the article below and the L.O.O.P. d
 title: "GravDiff-EMG: code for 'Gravity does not erase the individual'"
 authors:
   - family-names: Sakib
-    given-names: MD Salman
+    given-names: Md. Saiman
+    orcid: "https://orcid.org/0009-0009-8410-706X"
     affiliation: "The University of Texas Rio Grande Valley"
 license: MIT
 repository-code: "https://github.com/Sam2074/Gravity-diff-EMG-updated-version"
@@ -12,8 +13,9 @@ preferred-citation:
   title: "Gravity does not erase the individual: person-specific leg-muscle activity across simulated lunar, Martian and Earth gravity"
   authors:
     - family-names: Sakib
-      given-names: MD Salman
-  journal: "Frontiers in Physiology"
+      given-names: Md. Saiman
+      orcid: "https://orcid.org/0009-0009-8410-706X"
+  journal: "The Journal of Physiology"
   status: submitted
 references:
   - type: dataset

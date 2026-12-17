@@ -3,7 +3,7 @@
 Code for the article
 
 > **Gravity does not erase the individual: person-specific leg-muscle activity across simulated lunar, Martian and Earth gravity.**
-> MD Salman Sakib. Submitted to *Frontiers in Physiology*.
+> Md. Saiman Sakib. Submitted to *The Journal of Physiology*.
 
 Each participant's leg-muscle activity at simulated Martian gravity (0.38 g) is held out and predicted from other people and from the same person's lunar (0.17 g) and Earth (1 g) recordings, with conventional predictors, a deterministic network and a personalized residual diffusion model. The repository also contains the analyses of shared and individual responses to gravity, muscle activation signatures, stride timing, and the realism and memorization checks of the generated strides.
 
