@@ -23,7 +23,7 @@ Steps
      applied unchanged to validation and test.
   8. Export per fold (arrays flattened in column-major order, float64) and zip.
 
-Usage:  python experiment1/gravdiff_preprocessing.py [raw file, default data/human_RAW_DATA.bin] [output folder, default data/]
+Usage:  python gravdiff_preprocessing.py [raw file, default data/human_RAW_DATA.bin] [output folder, default data/]
         Writes data/GravDiff_Colab_Export/ (used by the Experiment 1 scripts) and its zip (for Colab).
 """
 import os, re, sys, shutil
@@ -31,11 +31,11 @@ import numpy as np, pandas as pd
 from scipy.signal import butter, lfilter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(os.path.dirname(HERE), "experiment2"))   # rparse.py lives in experiment2/
+sys.path.insert(0, HERE)   # rparse.py sits next to this script
 from rparse import read_rdata
 
-RAW = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(HERE), "data", "human_RAW_DATA.bin")
-OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.join(os.path.dirname(HERE), "data")
+RAW = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "data", "human_RAW_DATA.bin")
+OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.join(HERE, "data")
 EXPORT = os.path.join(OUT, "GravDiff_Colab_Export")
 FS, N_POINTS, RAIL = 2000, 256, 4.99985
 CHANNELS = ["LEAD_LEFT_VL", "LEAD_LEFT_ST", "LEAD_LEFT_BF", "LEAD_LEFT_TA", "LEAD_LEFT_SO",

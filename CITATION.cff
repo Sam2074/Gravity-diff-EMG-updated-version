@@ -6,7 +6,7 @@ authors:
     given-names: MD Salman
     affiliation: "The University of Texas Rio Grande Valley"
 license: MIT
-# repository-code: add the URL once the repository is public
+repository-code: "https://github.com/Sam2074/Gravity-diff-EMG-updated-version"
 preferred-citation:
   type: article
   title: "Gravity does not erase the individual: person-specific leg-muscle activity across simulated lunar, Martian and Earth gravity"

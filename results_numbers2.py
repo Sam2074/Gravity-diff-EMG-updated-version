@@ -1,6 +1,6 @@
 import numpy as np, pandas as pd, os, json
 from scipy.stats import wilcoxon
-E=os.environ.get('GRAVDIFF_EXP1_DATA', os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'data', 'GravDiff_Colab_Export'))
+E=os.environ.get('GRAVDIFF_EXP1_DATA', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'GravDiff_Colab_Export'))
 import sys; G=sys.argv[1]
 folds=sorted(d for d in os.listdir(E) if d.startswith('Fold'))
 def L(fd,k):

@@ -1,6 +1,6 @@
 import numpy as np, pandas as pd, os
-E=os.environ.get('GRAVDIFF_EXP1_DATA', os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'data', 'GravDiff_Colab_Export'))
-G=os.environ.get('GRAVDIFF_EXP1_RESULTS', os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'results', 'exp1'))
+E=os.environ.get('GRAVDIFF_EXP1_DATA', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'GravDiff_Colab_Export'))
+G=os.environ.get('GRAVDIFF_EXP1_RESULTS', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'results', 'exp1'))
 rows=[]
 for fd in sorted(d for d in os.listdir(E) if d.startswith('Fold')):
     sh=pd.read_csv(f'{E}/{fd}/tensor_shapes.csv').set_index('dataset')
